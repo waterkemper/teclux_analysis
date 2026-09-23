@@ -55,6 +55,12 @@ Nenhuma névoa restante: o pacote de prompts coordenados atingiu o destino deste
 
 ## Out of scope
 
+- Implementar ou testar codigo do modulo Laravel nesta jornada.
+
+## Decisions so far (continued)
+
+- [Auditar edicao de frete em transito e Contas a Pagar](issues/16-auditar-edicao-frete-em-transito-e-contas-a-pagar.md) - Delphi permite editar campos do frete do item fora de FECHADA por duplo clique, enquanto o Laravel bloqueia o grid/item; prompts 13 e 14 separam interacao e reconciliacao financeira.
+
 - Implementar ou testar código do módulo Laravel nesta jornada.
 - Alterar PAS, DFM, banco legado, migrations aplicadas ou artefatos gerados por `/speckit.specify`.
 - Redesenhar componentes compartilhados de grid, consulta ou autorização sem necessidade transversal comprovada.

@@ -1,0 +1,14 @@
+{
+  "module": "entregas.consulta-romaneios",
+  "status": "derived-from-authoritative-snapshot",
+  "derived_at": "2026-09-22",
+  "source_snapshot": {"file":"../../cadastro-romaneios/schema/postgresql-authoritative-2026-08-01.json","captured_at":"2026-08-01 02:50:29.244204-03","sha256":"14C3EBCEA42662AD0A5EE5560B6BFEA798022664DF5E37CD6EC67B03DC4A65DE","database":"tecsoft","schema":"public","server_version":"9.5.25","server_encoding":"SQL_ASCII","timezone":"America/Sao_Paulo"},
+  "required_relations": ["public.romaneios","public.romaneiosnotas","public.dadosfiscais","public.vfornecedores","public.duplicatas","public.usuarios","public.conferencia","public.filiais","public.notas","public.cupons","public.tabeladefretes","public.volumesdadosfiscais"],
+  "required_functions": ["public.retirabrancoepipeeascii255(character varying)"],
+  "missing_relations": [],
+  "missing_functions": [],
+  "confirmed_unique_keys": ["public.romaneios(numero)","public.romaneiosnotas(romaneio, dadofiscal)","public.dadosfiscais(numero)","public.vfornecedores(codigo, tipo)","public.usuarios(codigo)","public.conferencia(tipo, codigo)","public.filiais(codigo)","public.notas(dadofiscal)","public.cupons(dadofiscal)","public.tabeladefretes(codigo)","public.volumesdadosfiscais(dadofiscal, codigo)"],
+  "non_unique_access_paths": ["public.duplicatas(documentopag)","public.volumesdadosfiscais(dadofiscal)"],
+  "runtime_rules": ["Objeto ausente no snapshot bloqueia a especificacao.","Nao usar hasTable, Schema::has*, information_schema, pg_catalog ou teste condicional de driver no caminho de negocio.","Usar binds tipados e IN/ANY(array); nunca interpolar macros textuais.","Eliminar N+1 com consulta set-based.","Usar INNER JOIN somente em vinculos obrigatorios comprovados; LEFT JOIN somente quando ausencia for valida.","Executar EXPLAIN no ambiente alvo."],
+  "limitations": ["Cardinalidade operacional, distribuicao, locks e desempenho nao sao provados.","Semantica de tipocliente = L e macros Delphi permanece nao confirmada.","volumesdadosfiscais pode ter varias linhas por dadofiscal; LIMIT 1 sem ORDER BY e nao deterministico.","Nao e nova captura; e projecao rastreavel do snapshot autoritativo."]
+}
